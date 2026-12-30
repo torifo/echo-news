@@ -14,7 +14,7 @@
   },
   "keywords": ["news", "cli", "aggregator"],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "^25.3.0",

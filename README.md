@@ -191,3 +191,7 @@ npm run clean
 
 - [GNews API リファレンス](./docs/gnews-api.md)
 - [Currents API リファレンス](./docs/currents-api.md)
+
+## ライセンス
+
+[MIT License](LICENSE)
